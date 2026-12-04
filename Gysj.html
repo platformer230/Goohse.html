@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Открой</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 100px;
+      background: #1e1e2f;
+      color: #fff;
+    }
+    h1 { font-size: 40px; }
+    button {
+      margin-top: 30px;
+      padding: 15px 40px;
+      background: #7c4dff;
+      color: #fff;
+      font-size: 22px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+    #goose {
+      display: none;
+      margin-top: 30px;
+    }
+    #goose img {
+      width: 280px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    }
+  </style>
+</head>
+<body>
+  <h1>Открой</h1>
+  <button onclick="document.getElementById('goose').style.display='block'">Открыть</button>
+
+  <div id="goose">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Egyptian_Goose_%28Alopochen_aegyptiacus%29_RWD2.jpg/640px-Egyptian_Goose_%28Alopochen_aegyptiacus%29_RWD2.jpg" alt="Гусь">
+    <h2>Гусь! 🪿</h2>
+  </div>
+</body>
+</html>
